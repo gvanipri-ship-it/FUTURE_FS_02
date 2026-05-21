@@ -1,0 +1,66 @@
+.users-page {}
+
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.user-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.role-badge--admin {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.role-badge--agent {
+  background: var(--gray-100);
+  color: var(--gray-600);
+}
+
+.status-dot {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-dot--active { color: var(--success); }
+.status-dot--inactive { color: var(--danger); }
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
